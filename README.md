@@ -2,6 +2,8 @@
 
 ### Nǐ hǎo! <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="24px" alt="hi">
 
+![About me](https://readmes.pages.dev/text/about-me/wave)
+
 I'm **Boby**, an undergraduate Information Systems student at UPN Veteran Jakarta, with a strong passion for backend development.
 
 https://bobypratama.my.id
