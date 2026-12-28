@@ -1,8 +1,8 @@
 <img align="left" src="https://github.com/user-attachments/assets/de74ff21-fe52-4fd8-8844-5c986054f113">
 
-### Nǐ hǎo! <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="24px" alt="hi">
+![About me](https://readmes.pages.dev/text/about-me/wave/glow)
 
-![About me](https://readmes.pages.dev/text/about-me/wave)
+### Nǐ hǎo! <img src="https://user-images.githubusercontent.com/1303154/88677602-1635ba80-d120-11ea-84d8-d263ba5fc3c0.gif" width="24px" alt="hi">
 
 I'm **Boby**, an undergraduate Information Systems student at UPN Veteran Jakarta, with a strong passion for backend development.
 
